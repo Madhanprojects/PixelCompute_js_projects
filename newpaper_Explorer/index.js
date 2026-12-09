@@ -481,5 +481,5 @@ function dateTimeSorting(a,b){
     const [bHour,bMins,bSec]=bTime.split(":").map((val)=> Number(val));
     const dateA = new Date(aYear, aMonth - 1, aDate, aHour, aMins, aSec);
     const dateB = new Date(bYear, bMonth - 1, bDate, bHour, bMins, bSec);
-    return dateA - dateB;
+    return dateB - dateA;
 }
