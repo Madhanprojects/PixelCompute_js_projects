@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>news Paper Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="search-div">
+        🔎
+        <input id="search-bar" type="text">
+    </div>
+    
+    <header>
+        <div id="heading-container">
+            <h1>Top Stories For You</h1>
+            <div id="filter-categories">
+                <button class="category-btn btn-clicked" value="all">All</button>
+                <button class="category-btn" value="politics">Politics</button>
+                <button class="category-btn" value="business">Business</button>
+                <button class="category-btn" value="sport">Sports</button>
+                <button class="category-btn" value="entertainment">Entertainment</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div id="news-container">
+            <div id="first-news-card"></div>
+            <div id="remaining-news-card"></div>
+        </div>
+        <div id="show-more-btn-div"></div>
+        
+    </main>
+    <script src="index.js"></script>
+    
+</body>
+</html>
